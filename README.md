@@ -12,7 +12,7 @@ it, moving a track is the same two operations in the other order, and undo is th
 inverse of each change run against the list. That is the same shape as a music
 player's queue, an editor's undo history, and the free-list inside a database page.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/17-playlist-editor/
 
 ## What it does
 
