@@ -1,0 +1,24 @@
+run: 2026-12-24 03:21 UTC  (after the review pass)
+python: Python 3.10.12
+
+== python tests
+........................................................................................................
+----------------------------------------------------------------------
+Ran 104 tests in 0.892s
+
+OK
+
+== node test
+browser engine: 23 checks passed
+
+== bench, four sizes (the table the README quotes)
+remove one item from the middle, then put it back:
+      items    list us   linked us  list/linked
+       1000      0.400       1.201        0.33x
+      10000      3.760       1.223        3.08x
+     100000     35.083       1.190       29.48x
+    1000000    395.162       1.104      357.93x
+
+find one id, which is what you need before you can remove it:
+      items    scan us    dict us   scan/dict
+     100000    374.149      0.328     1140.4x
